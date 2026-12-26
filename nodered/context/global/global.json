@@ -1,157 +1,13 @@
 {
     "go_e_car_sidst": 1,
     "sol_power": 0,
-    "grid_power": 881.2,
-    "load_power": 860,
+    "grid_power": 363.5,
+    "load_power": 360,
     "batteri_power": 0,
-    "batteri_soc": 14,
-    "batteri_temp": 11,
+    "batteri_soc": 13,
+    "batteri_temp": 12,
     "har_nok_prisdata": false,
     "priser_raw": [
-        {
-            "time": "2026-12-24T00:00:00+01:00",
-            "pris": 0.4304,
-            "spotpris": 0.1484,
-            "hour": 0
-        },
-        {
-            "time": "2026-12-24T01:00:00+01:00",
-            "pris": 0.415,
-            "spotpris": 0.1361,
-            "hour": 1
-        },
-        {
-            "time": "2026-12-24T02:00:00+01:00",
-            "pris": 0.3955,
-            "spotpris": 0.1205,
-            "hour": 2
-        },
-        {
-            "time": "2026-12-24T03:00:00+01:00",
-            "pris": 0.411,
-            "spotpris": 0.1329,
-            "hour": 3
-        },
-        {
-            "time": "2026-12-24T04:00:00+01:00",
-            "pris": 0.4065,
-            "spotpris": 0.1293,
-            "hour": 4
-        },
-        {
-            "time": "2026-12-24T05:00:00+01:00",
-            "pris": 0.4008,
-            "spotpris": 0.1248,
-            "hour": 5
-        },
-        {
-            "time": "2026-12-24T06:00:00+01:00",
-            "pris": 0.4844,
-            "spotpris": 0.1057,
-            "hour": 6
-        },
-        {
-            "time": "2026-12-24T07:00:00+01:00",
-            "pris": 0.6804,
-            "spotpris": 0.2625,
-            "hour": 7
-        },
-        {
-            "time": "2026-12-24T08:00:00+01:00",
-            "pris": 0.9734,
-            "spotpris": 0.4969,
-            "hour": 8
-        },
-        {
-            "time": "2026-12-24T09:00:00+01:00",
-            "pris": 1.199,
-            "spotpris": 0.6774,
-            "hour": 9
-        },
-        {
-            "time": "2026-12-24T10:00:00+01:00",
-            "pris": 1.188,
-            "spotpris": 0.6686,
-            "hour": 10
-        },
-        {
-            "time": "2026-12-24T11:00:00+01:00",
-            "pris": 1.1649,
-            "spotpris": 0.6501,
-            "hour": 11
-        },
-        {
-            "time": "2026-12-24T12:00:00+01:00",
-            "pris": 1.217,
-            "spotpris": 0.6918,
-            "hour": 12
-        },
-        {
-            "time": "2026-12-24T13:00:00+01:00",
-            "pris": 1.3016,
-            "spotpris": 0.7595,
-            "hour": 13
-        },
-        {
-            "time": "2026-12-24T14:00:00+01:00",
-            "pris": 1.3941,
-            "spotpris": 0.8335,
-            "hour": 14
-        },
-        {
-            "time": "2026-12-24T15:00:00+01:00",
-            "pris": 1.5662,
-            "spotpris": 0.9712,
-            "hour": 15
-        },
-        {
-            "time": "2026-12-24T16:00:00+01:00",
-            "pris": 1.6625,
-            "spotpris": 1.0482,
-            "hour": 16
-        },
-        {
-            "time": "2026-12-24T17:00:00+01:00",
-            "pris": 2.022,
-            "spotpris": 1.0783,
-            "hour": 17
-        },
-        {
-            "time": "2026-12-24T18:00:00+01:00",
-            "pris": 1.9848,
-            "spotpris": 1.0485,
-            "hour": 18
-        },
-        {
-            "time": "2026-12-24T19:00:00+01:00",
-            "pris": 1.9618,
-            "spotpris": 1.0301,
-            "hour": 19
-        },
-        {
-            "time": "2026-12-24T20:00:00+01:00",
-            "pris": 1.9733,
-            "spotpris": 1.0393,
-            "hour": 20
-        },
-        {
-            "time": "2026-12-24T21:00:00+01:00",
-            "pris": 1.6305,
-            "spotpris": 1.0226,
-            "hour": 21
-        },
-        {
-            "time": "2026-12-24T22:00:00+01:00",
-            "pris": 1.6485,
-            "spotpris": 1.037,
-            "hour": 22
-        },
-        {
-            "time": "2026-12-24T23:00:00+01:00",
-            "pris": 1.5943,
-            "spotpris": 0.9936,
-            "hour": 23
-        },
         {
             "time": "2026-12-25T00:00:00+01:00",
             "pris": 1.3853,
@@ -294,179 +150,155 @@
             "time": "2026-12-25T23:00:00+01:00",
             "pris": 1.6254,
             "spotpris": 1.0185,
+            "hour": 23
+        },
+        {
+            "time": "2026-12-26T00:00:00+01:00",
+            "pris": 1.2704,
+            "spotpris": 0.8204,
+            "hour": 0
+        },
+        {
+            "time": "2026-12-26T01:00:00+01:00",
+            "pris": 1.2112,
+            "spotpris": 0.7731,
+            "hour": 1
+        },
+        {
+            "time": "2026-12-26T02:00:00+01:00",
+            "pris": 1.1005,
+            "spotpris": 0.6845,
+            "hour": 2
+        },
+        {
+            "time": "2026-12-26T03:00:00+01:00",
+            "pris": 1.0251,
+            "spotpris": 0.6242,
+            "hour": 3
+        },
+        {
+            "time": "2026-12-26T04:00:00+01:00",
+            "pris": 0.9725,
+            "spotpris": 0.5821,
+            "hour": 4
+        },
+        {
+            "time": "2026-12-26T05:00:00+01:00",
+            "pris": 0.8412,
+            "spotpris": 0.4771,
+            "hour": 5
+        },
+        {
+            "time": "2026-12-26T06:00:00+01:00",
+            "pris": 0.8768,
+            "spotpris": 0.4196,
+            "hour": 6
+        },
+        {
+            "time": "2026-12-26T07:00:00+01:00",
+            "pris": 0.8422,
+            "spotpris": 0.392,
+            "hour": 7
+        },
+        {
+            "time": "2026-12-26T08:00:00+01:00",
+            "pris": 0.726,
+            "spotpris": 0.299,
+            "hour": 8
+        },
+        {
+            "time": "2026-12-26T09:00:00+01:00",
+            "pris": 0.6194,
+            "spotpris": 0.2137,
+            "hour": 9
+        },
+        {
+            "time": "2026-12-26T10:00:00+01:00",
+            "pris": 0.6114,
+            "spotpris": 0.2073,
+            "hour": 10
+        },
+        {
+            "time": "2026-12-26T11:00:00+01:00",
+            "pris": 0.6709,
+            "spotpris": 0.2549,
+            "hour": 11
+        },
+        {
+            "time": "2026-12-26T12:00:00+01:00",
+            "pris": 0.6755,
+            "spotpris": 0.2586,
+            "hour": 12
+        },
+        {
+            "time": "2026-12-26T13:00:00+01:00",
+            "pris": 0.6166,
+            "spotpris": 0.2115,
+            "hour": 13
+        },
+        {
+            "time": "2026-12-26T14:00:00+01:00",
+            "pris": 0.5744,
+            "spotpris": 0.1777,
+            "hour": 14
+        },
+        {
+            "time": "2026-12-26T15:00:00+01:00",
+            "pris": 0.5739,
+            "spotpris": 0.1773,
+            "hour": 15
+        },
+        {
+            "time": "2026-12-26T16:00:00+01:00",
+            "pris": 0.5849,
+            "spotpris": 0.1861,
+            "hour": 16
+        },
+        {
+            "time": "2026-12-26T17:00:00+01:00",
+            "pris": 0.9655,
+            "spotpris": 0.2331,
+            "hour": 17
+        },
+        {
+            "time": "2026-12-26T18:00:00+01:00",
+            "pris": 0.8962,
+            "spotpris": 0.1776,
+            "hour": 18
+        },
+        {
+            "time": "2026-12-26T19:00:00+01:00",
+            "pris": 0.8668,
+            "spotpris": 0.1541,
+            "hour": 19
+        },
+        {
+            "time": "2026-12-26T20:00:00+01:00",
+            "pris": 0.8564,
+            "spotpris": 0.1458,
+            "hour": 20
+        },
+        {
+            "time": "2026-12-26T21:00:00+01:00",
+            "pris": 0.534,
+            "spotpris": 0.1454,
+            "hour": 21
+        },
+        {
+            "time": "2026-12-26T22:00:00+01:00",
+            "pris": 0.4776,
+            "spotpris": 0.1003,
+            "hour": 22
+        },
+        {
+            "time": "2026-12-26T23:00:00+01:00",
+            "pris": 0.415,
+            "spotpris": 0.0502,
             "hour": 23
         }
     ],
     "priser": [
         {
-            "time": "2026-12-23T00:00:00+01:00",
-            "pris": 1.9599,
-            "spotpris": 1.372,
-            "hour": 0,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T01:00:00+01:00",
-            "pris": 1.8536,
-            "spotpris": 1.287,
-            "hour": 1,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T02:00:00+01:00",
-            "pris": 1.7936,
-            "spotpris": 1.239,
-            "hour": 2,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T03:00:00+01:00",
-            "pris": 1.6751,
-            "spotpris": 1.1442,
-            "hour": 3,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T04:00:00+01:00",
-            "pris": 1.6329,
-            "spotpris": 1.1104,
-            "hour": 4,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T05:00:00+01:00",
-            "pris": 1.6463,
-            "spotpris": 1.1212,
-            "hour": 5,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T06:00:00+01:00",
-            "pris": 1.9195,
-            "spotpris": 1.2538,
-            "hour": 6,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T07:00:00+01:00",
-            "pris": 2.0251,
-            "spotpris": 1.3383,
-            "hour": 7,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T08:00:00+01:00",
-            "pris": 2.0499,
-            "spotpris": 1.3581,
-            "hour": 8,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T09:00:00+01:00",
-            "pris": 2.0521,
-            "spotpris": 1.3599,
-            "hour": 9,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T10:00:00+01:00",
-            "pris": 1.974,
-            "spotpris": 1.2974,
-            "hour": 10,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T11:00:00+01:00",
-            "pris": 1.8564,
-            "spotpris": 1.2033,
-            "hour": 11,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T12:00:00+01:00",
-            "pris": 1.7621,
-            "spotpris": 1.1279,
-            "hour": 12,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T13:00:00+01:00",
-            "pris": 1.6574,
-            "spotpris": 1.0441,
-            "hour": 13,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T14:00:00+01:00",
-            "pris": 1.6466,
-            "spotpris": 1.0355,
-            "hour": 14,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T15:00:00+01:00",
-            "pris": 1.6631,
-            "spotpris": 1.0487,
-            "hour": 15,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T16:00:00+01:00",
-            "pris": 1.736,
-            "spotpris": 1.107,
-            "hour": 16,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T17:00:00+01:00",
-            "pris": 2.1148,
-            "spotpris": 1.1525,
-            "hour": 17,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T18:00:00+01:00",
-            "pris": 2.1159,
-            "spotpris": 1.1534,
-            "hour": 18,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T19:00:00+01:00",
-            "pris": 1.9308,
-            "spotpris": 1.0053,
-            "hour": 19,
-            "zone": "dyr"
-        },
-        {
-            "time": "2026-12-23T20:00:00+01:00",
-            "pris": 1.6924,
-            "spotpris": 0.8146,
-            "hour": 20,
-            "zone": "normal"
-        },
-        {
-            "time": "2026-12-23T21:00:00+01:00",
-            "pris": 1.1914,
-            "spotpris": 0.6713,
-            "hour": 21,
-            "zone": "billig"
-        },
-        {
-            "time": "2026-12-23T22:00:00+01:00",
-            "pris": 1.1035,
-            "spotpris": 0.601,
-            "hour": 22,
-            "zone": "billig"
-        },
-        {
-            "time": "2026-12-23T23:00:00+01:00",
-            "pris": 0.8024,
-            "spotpris": 0.3601,
-            "hour": 23,
-            "zone": "billig"
-        },
-        {
             "time": "2026-12-24T00:00:00+01:00",
             "pris": 0.4304,
             "spotpris": 0.1484,
@@ -527,35 +359,35 @@
             "pris": 0.9734,
             "spotpris": 0.4969,
             "hour": 8,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-24T09:00:00+01:00",
             "pris": 1.199,
             "spotpris": 0.6774,
             "hour": 9,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-24T10:00:00+01:00",
             "pris": 1.188,
             "spotpris": 0.6686,
             "hour": 10,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-24T11:00:00+01:00",
             "pris": 1.1649,
             "spotpris": 0.6501,
             "hour": 11,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-24T12:00:00+01:00",
             "pris": 1.217,
             "spotpris": 0.6918,
             "hour": 12,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-24T13:00:00+01:00",
@@ -576,14 +408,14 @@
             "pris": 1.5662,
             "spotpris": 0.9712,
             "hour": 15,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-24T16:00:00+01:00",
             "pris": 1.6625,
             "spotpris": 1.0482,
             "hour": 16,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-24T17:00:00+01:00",
@@ -618,21 +450,21 @@
             "pris": 1.6305,
             "spotpris": 1.0226,
             "hour": 21,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-24T22:00:00+01:00",
             "pris": 1.6485,
             "spotpris": 1.037,
             "hour": 22,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-24T23:00:00+01:00",
             "pris": 1.5943,
             "spotpris": 0.9936,
             "hour": 23,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-25T00:00:00+01:00",
@@ -653,28 +485,28 @@
             "pris": 1.277,
             "spotpris": 0.8257,
             "hour": 2,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-25T03:00:00+01:00",
             "pris": 1.2315,
             "spotpris": 0.7893,
             "hour": 3,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-25T04:00:00+01:00",
             "pris": 1.2027,
             "spotpris": 0.7663,
             "hour": 4,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-25T05:00:00+01:00",
             "pris": 1.2216,
             "spotpris": 0.7814,
             "hour": 5,
-            "zone": "billig"
+            "zone": "normal"
         },
         {
             "time": "2026-12-25T06:00:00+01:00",
@@ -695,21 +527,21 @@
             "pris": 1.539,
             "spotpris": 0.9494,
             "hour": 8,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-25T09:00:00+01:00",
             "pris": 1.6336,
             "spotpris": 1.0251,
             "hour": 9,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-25T10:00:00+01:00",
             "pris": 1.7174,
             "spotpris": 1.0921,
             "hour": 10,
-            "zone": "normal"
+            "zone": "dyr"
         },
         {
             "time": "2026-12-25T11:00:00+01:00",
@@ -800,17 +632,185 @@
             "pris": 1.6254,
             "spotpris": 1.0185,
             "hour": 23,
+            "zone": "dyr"
+        },
+        {
+            "time": "2026-12-26T00:00:00+01:00",
+            "pris": 1.2704,
+            "spotpris": 0.8204,
+            "hour": 0,
             "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T01:00:00+01:00",
+            "pris": 1.2112,
+            "spotpris": 0.7731,
+            "hour": 1,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T02:00:00+01:00",
+            "pris": 1.1005,
+            "spotpris": 0.6845,
+            "hour": 2,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T03:00:00+01:00",
+            "pris": 1.0251,
+            "spotpris": 0.6242,
+            "hour": 3,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T04:00:00+01:00",
+            "pris": 0.9725,
+            "spotpris": 0.5821,
+            "hour": 4,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T05:00:00+01:00",
+            "pris": 0.8412,
+            "spotpris": 0.4771,
+            "hour": 5,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T06:00:00+01:00",
+            "pris": 0.8768,
+            "spotpris": 0.4196,
+            "hour": 6,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T07:00:00+01:00",
+            "pris": 0.8422,
+            "spotpris": 0.392,
+            "hour": 7,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T08:00:00+01:00",
+            "pris": 0.726,
+            "spotpris": 0.299,
+            "hour": 8,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T09:00:00+01:00",
+            "pris": 0.6194,
+            "spotpris": 0.2137,
+            "hour": 9,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T10:00:00+01:00",
+            "pris": 0.6114,
+            "spotpris": 0.2073,
+            "hour": 10,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T11:00:00+01:00",
+            "pris": 0.6709,
+            "spotpris": 0.2549,
+            "hour": 11,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T12:00:00+01:00",
+            "pris": 0.6755,
+            "spotpris": 0.2586,
+            "hour": 12,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T13:00:00+01:00",
+            "pris": 0.6166,
+            "spotpris": 0.2115,
+            "hour": 13,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T14:00:00+01:00",
+            "pris": 0.5744,
+            "spotpris": 0.1777,
+            "hour": 14,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T15:00:00+01:00",
+            "pris": 0.5739,
+            "spotpris": 0.1773,
+            "hour": 15,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T16:00:00+01:00",
+            "pris": 0.5849,
+            "spotpris": 0.1861,
+            "hour": 16,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T17:00:00+01:00",
+            "pris": 0.9655,
+            "spotpris": 0.2331,
+            "hour": 17,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T18:00:00+01:00",
+            "pris": 0.8962,
+            "spotpris": 0.1776,
+            "hour": 18,
+            "zone": "normal"
+        },
+        {
+            "time": "2026-12-26T19:00:00+01:00",
+            "pris": 0.8668,
+            "spotpris": 0.1541,
+            "hour": 19,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T20:00:00+01:00",
+            "pris": 0.8564,
+            "spotpris": 0.1458,
+            "hour": 20,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T21:00:00+01:00",
+            "pris": 0.534,
+            "spotpris": 0.1454,
+            "hour": 21,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T22:00:00+01:00",
+            "pris": 0.4776,
+            "spotpris": 0.1003,
+            "hour": 22,
+            "zone": "billig"
+        },
+        {
+            "time": "2026-12-26T23:00:00+01:00",
+            "pris": 0.415,
+            "spotpris": 0.0502,
+            "hour": 23,
+            "zone": "billig"
         }
     ],
-    "billigGraense": 1.277,
-    "dyrGraense": 1.7204,
+    "billigGraense": 0.8768,
+    "dyrGraense": 1.539,
     "nuvaerende": {
-        "time": "2026-12-25T02:00:00+01:00",
-        "pris": 1.277,
-        "spotpris": 0.8257,
+        "time": "2026-12-26T02:00:00+01:00",
+        "pris": 1.1005,
+        "spotpris": 0.6845,
         "hour": 2,
-        "zone": "billig"
+        "zone": "normal"
     },
     "growatt_mode": "load_first",
     "discharge_mode": "stop",
@@ -822,11 +822,11 @@
     "go_e_car": 1,
     "go_e_amp": 16,
     "go_e_wh": 4694.440218,
-    "vejr_temp_max": 9,
+    "vejr_temp_max": 10,
     "vejr_temp_min": 7,
     "vejr_tekst": "let regn",
-    "vejr_skyer": 64,
-    "vejr_sol_potentiale": "⛅ Moderat solpotentiale",
+    "vejr_skyer": 100,
+    "vejr_sol_potentiale": "☁️ Lavt solpotentiale",
     "battery_energy_in": 30.51,
     "battery_energy_out": 28.72,
     "grid_energy_in": 144.47,
@@ -851,15 +851,15 @@
     "ladeplan": {
         "timer": [
             {
-                "time": "2026-12-25T04:00:00+01:00",
-                "pris": 1.2027
+                "time": "2026-12-26T05:00:00+01:00",
+                "pris": 0.8412
             }
         ],
         "manglerKwh": 0,
         "timerNodvendige": 0,
         "bilTilsluttet": false,
         "carSoc": 100,
-        "deadline": "2026-12-25T05:00:00.000Z"
+        "deadline": "2026-12-26T05:00:00.000Z"
     },
     "kalender_igangvaerende": [
         {
@@ -906,20 +906,20 @@
         "battery": 100
     },
     "depot_lys_state": {
-        "state": "OFF",
-        "linkquality": 252,
-        "opdateret": "2026-12-24T20:11:37.268Z"
+        "state": "ON",
+        "linkquality": 255,
+        "opdateret": "2026-12-25T21:25:06.588Z"
     },
     "sol_prognose_rest_kwh": 0,
     "discharge_status": {
         "mode": "stop",
         "aarsag": "🌅 Før kl. 16, normal/billig pris → afladning forhindret",
-        "manglerTilFuldKwh": 5.59,
-        "zone": "billig",
-        "pris": 1.277,
-        "soc": 14,
+        "manglerTilFuldKwh": 5.66,
+        "zone": "normal",
+        "pris": 1.1005,
+        "soc": 13,
         "time": 2,
-        "opdateret": "2026-12-25T01:59:35.918Z"
+        "opdateret": "2026-12-26T01:59:27.577Z"
     },
     "sol_prognose_dagens_total": {
         "timer": [
@@ -964,7 +964,7 @@
         "restKwhTil16": 0,
         "opdateret": "2026-11-10T18:25:18.804Z"
     },
-    "sidste_growatt_data_ts": 1798163979588,
+    "sidste_growatt_data_ts": 1798250368654,
     "badstor_seneste": {
         "temperature": 24.88,
         "humidity": 62.16,
@@ -977,8 +977,8 @@
     "go_e_psm_sidst": 2,
     "go_e_psm_skift_tid": "2026-10-03T11:00:04.421Z",
     "pris_tarif_version": "v2-vinter-2026",
-    "pris_overblik_sendt": "2026-12-25",
-    "batteri_tip_sendt": "2026-12-25",
+    "pris_overblik_sendt": "2026-12-26",
+    "batteri_tip_sendt": "2026-12-26",
     "netlad": {
         "aktiv": false
     },
@@ -988,15 +988,15 @@
         "udloeb": null,
         "status": "slukket",
         "aarsag": "",
-        "soc": 14,
+        "soc": 13,
         "maalSoc": 95,
         "manglerKwh": 0,
         "timerNoedvendige": 0,
         "valgte": [],
-        "opdateret": "2026-12-25T01:59:35.921Z"
+        "opdateret": "2026-12-26T01:59:27.580Z"
     },
     "netlad_sidste_sendt": {
         "v": "0",
-        "t": 1798163965917
+        "t": 1798250362577
     }
 }
