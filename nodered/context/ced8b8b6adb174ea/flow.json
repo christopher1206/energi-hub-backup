@@ -18,8 +18,8 @@
     "koekken_freshness_alarm": true,
     "vagt": {
         "priser": {
-            "fejl": 50,
-            "alarm": true
+            "fejl": 0,
+            "alarm": false
         },
         "influx": {
             "fejl": 0,
